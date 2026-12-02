@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인과 도식 복습 — 팀전</title>
+  <link rel="stylesheet" href="css/base.css">
+</head>
+<body>
+  <div class="bar">
+    <b id="header"></b>
+  </div>
+  <p id="turn-line"></p>
+  <p id="message" class="error" aria-live="polite"></p>
+
+  <div id="reason-panel" class="panel hidden"></div>
+  <div id="board"></div>
+  <div id="cross-panel" class="panel hidden"></div>
+  <div id="why-panel" class="panel hidden"></div>
+
+  <div id="deck-wrap">
+    <div class="bar">
+      <span id="deck-hint" class="muted"></span>
+      <button id="hint-btn" class="hidden">힌트 (−1점)</button>
+    </div>
+    <div id="deck" class="deck"></div>
+  </div>
+  <script type="module" src="js/pages/play.js"></script>
+</body>
+</html>

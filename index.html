@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인과 도식 복습 — 들어가기</title>
+  <link rel="stylesheet" href="css/base.css">
+</head>
+<body>
+  <h1>인과 도식 복습</h1>
+  <div class="panel" style="max-width: 420px">
+    <div class="bar"><label>방 코드 <input id="code" inputmode="numeric" maxlength="4" size="6"></label></div>
+    <div class="bar"><label>이름 <input id="name" maxlength="10"></label></div>
+    <div class="bar"><label>모둠 번호 <select id="team"><option value="">고르기</option></select></label></div>
+    <div class="bar"><button id="join" class="primary">들어가기</button></div>
+    <p id="error" class="error"></p>
+  </div>
+  <script type="module" src="js/pages/join.js"></script>
+</body>
+</html>

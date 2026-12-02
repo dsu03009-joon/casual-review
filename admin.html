@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인과 도식 복습 — 관리</title>
+  <link rel="stylesheet" href="css/base.css">
+</head>
+<body>
+  <h1>인과 도식 복습 — 교사 관리 화면</h1>
+
+  <section id="pin-section">
+    <div class="bar">
+      <label>관리 비밀번호 <input id="pin" type="password" inputmode="numeric" autocomplete="off"></label>
+      <button id="pin-ok" class="primary">들어가기</button>
+      <span id="pin-error" class="error"></span>
+    </div>
+  </section>
+
+  <section id="room-section" class="hidden">
+    <h2>새 방 만들기</h2>
+    <div class="bar">
+      <label>반 이름 <input id="class-label" placeholder="2학년 3반"></label>
+      <label>도식 <select id="board-select"></select></label>
+      <button id="create-room" class="primary">방 만들기</button>
+    </div>
+    <h2>기존 방 열기</h2>
+    <div class="bar">
+      <label>방 코드 <input id="open-code" inputmode="numeric" maxlength="4" size="6"></label>
+      <button id="open-room">열기</button>
+    </div>
+    <p id="room-error" class="error"></p>
+  </section>
+
+  <section id="control-section" class="hidden">
+    <div class="bar">
+      <span class="big">방 코드: <b id="room-code"></b></span>
+      <span id="room-info" class="muted"></span>
+      <a id="screen-link" target="_blank">프로젝터 화면 열기</a>
+      <button id="leave-room">다른 방</button>
+    </div>
+    <div class="bar">
+      상태: <b id="status-text"></b>
+      <button id="btn-start" class="primary">시작</button>
+      <button id="btn-pause">일시정지</button>
+      <button id="btn-end">종료</button>
+      <span id="end-confirm" class="hidden">종료하면 학생들이 더 이상 풀 수 없어요.
+        <button id="btn-end-yes" class="primary">정말 종료</button>
+        <button id="btn-end-no">취소</button>
+      </span>
+    </div>
+    <div class="bar">
+      <b id="blank-count"></b>
+      <button id="all-blank">전체 비우기</button>
+      <button id="all-show">전체 보이기</button>
+      <button id="easy-blank">쉬운 칸만 비우기</button>
+      <label><input type="checkbox" id="opt-cross"> 시대 잇기 문제</label>
+      <label><input type="checkbox" id="opt-hints"> 힌트 허용</label>
+    </div>
+    <p id="settings-note" class="muted"></p>
+    <div id="board"></div>
+
+    <h2>모둠 현황</h2>
+    <table>
+      <thead><tr><th>모둠</th><th>접속 중</th><th>확정한 칸</th><th>점수</th><th>지금 차례</th></tr></thead>
+      <tbody id="team-rows"></tbody>
+    </table>
+
+    <h2>결과</h2>
+    <div class="bar"><button id="csv">CSV 내려받기</button></div>
+    <h3>많이 틀린 칸</h3>
+    <ol id="accuracy"></ol>
+    <h3>"왜 이어질까?" 학생 답</h3>
+    <div id="why-answers"></div>
+  </section>
+
+  <script type="module" src="js/pages/admin.js"></script>
+</body>
+</html>
