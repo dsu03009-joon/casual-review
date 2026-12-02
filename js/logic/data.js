@@ -11,7 +11,29 @@ export async function loadBoards() {
   return res.json();
 }
 
+// 고대·중세·근대를 한 화면에 이어 붙인 '전체' 도식의 id
+export const ALL_BOARD_ID = 'all';
+export const ALL_BOARD_TITLE = '고대·중세·근대 전체';
+const mergedCache = new WeakMap();
+
+// 모든 도식을 차례대로 이어 붙여요. 도식마다 이름표 줄이 앞에 붙어 새 구역(시기)이 돼요.
+export function mergeBoards(boards, id, title) {
+  const merged = { id, title, period: id, rows: [], nodes: {}, arrows: [], teacherNotes: [] };
+  for (const b of boards) {
+    const offset = merged.rows.length + 1;
+    merged.rows.push([{ label: b.title }], ...b.rows);
+    Object.assign(merged.nodes, b.nodes);
+    merged.arrows.push(...b.arrows);
+    merged.teacherNotes.push(...(b.teacherNotes ?? []).map((n) => ({ ...n, row: n.row + offset })));
+  }
+  return merged;
+}
+
 export function getBoard(content, boardId) {
+  if (boardId === ALL_BOARD_ID) {
+    if (!mergedCache.has(content)) mergedCache.set(content, mergeBoards(content.boards, ALL_BOARD_ID, ALL_BOARD_TITLE));
+    return mergedCache.get(content);
+  }
   return content.boards.find((b) => b.id === boardId) ?? null;
 }
 

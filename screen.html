@@ -3,20 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>인과 도식 복습 — 순위</title>
+  <title>맥락으로 뼈대 잡기 — 순위</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
   <link rel="stylesheet" href="css/base.css">
-  <style>
-    body { font-size: 28px; }
-    h1 { font-size: 40px; }
-    table { width: 100%; max-width: 1100px; margin: 24px auto; }
-    th, td { padding: 10px 18px; font-size: 32px; }
-  </style>
 </head>
-<body>
-  <h1 id="title">인과 도식 복습</h1>
-  <p><span id="code-line"></span> · <span id="status"></span></p>
-  <table>
-    <thead><tr><th>순위</th><th>모둠</th><th>점수</th><th>확정한 칸</th></tr></thead>
+<body class="screen">
+  <div class="screen-head">
+    <div>
+      <p id="sub-line" class="screen-sub"></p>
+      <h1 id="title">모둠 노선도</h1>
+    </div>
+    <span class="spacer"></span>
+    <span id="status" class="status-dot"></span>
+    <div class="code-box"><span>방 코드</span><b id="code-line"></b></div>
+  </div>
+  <p id="solo-line" class="big"></p>
+  <ol id="routes" class="routes"></ol>
+  <table id="solo-table" class="hidden" style="width:100%; max-width:1100px; margin:24px auto">
+    <thead id="head"></thead>
     <tbody id="rows"></tbody>
   </table>
   <p id="error" class="error"></p>

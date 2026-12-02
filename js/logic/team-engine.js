@@ -30,10 +30,11 @@ export function normalizeTeam(raw) {
     t.cross[id] = { votes: { ...(x.votes ?? {}) }, done: !!x.done, correct: !!x.correct };
   }
   for (const [id, list] of Object.entries(raw.why ?? {})) t.why[id] = toArray(list);
+  if (raw.lastExplainer) t.lastExplainer = raw.lastExplainer;
   return t;
 }
 
-function nextOnline(team, from) {
+export function nextOnline(team, from) {
   const order = team.order;
   const start = order.indexOf(from);
   for (let i = 1; i <= order.length; i++) {
@@ -49,7 +50,7 @@ function onlineCount(team) {
 
 const fail = (team, error) => ({ team, error });
 
-function passRoles(t, gone) {
+export function passRoles(t, gone) {
   if (t.placer === gone) t.placer = nextOnline(t, gone);
   if (t.pending && t.pending.explainer === gone) {
     const from = t.members[t.pending.placer]?.online ? t.pending.placer : gone;

@@ -7,6 +7,9 @@ import { normalizeTeam } from '../logic/team-engine.js';
 import { teamScore } from '../logic/scoring.js';
 import { renderBoard } from '../ui/board-view.js';
 import { errorMessage, josa, whyQuestion } from '../ui/messages.js';
+import { teamColor, inkOn } from '../ui/colors.js';
+import { openSummary } from '../ui/summary-view.js';
+import { blankCount } from '../logic/board.js';
 
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
@@ -99,9 +102,18 @@ function noticeChanges() {
 
 function renderHeader() {
   const score = teamScore(team, settings);
-  $('header').textContent = `${teamNo}모둠 · ${nameOf(me)} · 점수 ${score}점`;
+  const header = $('header');
+  header.innerHTML = '';
+  const chip = Object.assign(document.createElement('span'), { className: 'team-chip', textContent: `${teamNo}모둠` });
+  chip.style.setProperty('--team', teamColor(teamNo));
+  chip.style.setProperty('--team-ink', inkOn(teamColor(teamNo)));
+  const who = Object.assign(document.createElement('span'), { textContent: nameOf(me) });
+  who.style.fontWeight = '700';
+  const pts = Object.assign(document.createElement('span'), { className: 'score', textContent: `${score}점` });
+  header.append(chip, who, pts);
   if (!meta) return;
-  if (meta.status === 'ended') $('turn-line').textContent = '활동이 끝났어요. 수고했어요! 회색 칸은 채우지 못한 칸의 정답이에요.';
+  $('summary-btn').classList.toggle('hidden', meta.status !== 'ended');
+  if (meta.status === 'ended') $('turn-line').textContent = '활동이 끝났어요. 수고했어요! 회색 점선 칸은 채우지 못한 칸의 정답이에요.';
   else if (!running()) $('turn-line').textContent = '선생님이 시작하면 풀 수 있어요.';
   else if (team.pending) {
     const who = nameOf(team.pending.explainer);
@@ -144,7 +156,8 @@ function renderDeck() {
   box.innerHTML = '';
   box.classList.toggle('disabled', !myTurn() || !running());
   for (const id of deck) {
-    const c = document.createElement('div');
+    const c = document.createElement('button');
+    c.type = 'button';
     c.className = 'card' + (hinted.includes(id) ? ' highlight' : '');
     c.textContent = board.nodes[id].card;
     c.addEventListener('click', async () => {
@@ -248,9 +261,23 @@ function renderWhy() {
   }
 }
 
+// 활동이 끝나면 그 시대 도식을 한눈에 보는 노선도 팝업을 띄워요.
+let summaryShown = false;
+function showSummary() {
+  const missed = {};
+  for (const id of Object.keys(settings.blanks)) if (settings.blanks[id] && board.nodes[id] && !team.cells[id]) missed[id] = true;
+  const total = blankCount(board, settings.blanks);
+  const done = total - Object.keys(missed).length;
+  openSummary({ board, blanks: settings.blanks, missed, stats: `${teamNo}모둠 · 확정 ${done} / ${total}칸 · ${teamScore(team, settings)}점` });
+}
+
 function render() {
   if (!board || !meta) return;
   renderHeader();
+  if (meta.status === 'ended' && !summaryShown) {
+    summaryShown = true;
+    requestAnimationFrame(showSummary);
+  }
   renderReason();
   renderBoard($('board'), board, { role: 'student', settings, team, flashNodeId, selected, ended: meta.status === 'ended' }, {
     onCell: (nodeId) => {
@@ -309,6 +336,8 @@ async function main() {
     repairTurn();
   });
 }
+
+$('summary-btn').addEventListener('click', () => { if (board) showSummary(); });
 
 $('hint-btn').addEventListener('click', () => {
   if (selected) act({ type: 'hint', nodeId: selected });

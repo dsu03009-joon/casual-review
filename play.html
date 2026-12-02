@@ -3,25 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>인과 도식 복습 — 팀전</title>
+  <title>맥락으로 뼈대 잡기 — 팀전</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
   <link rel="stylesheet" href="css/base.css">
 </head>
-<body>
-  <div class="bar">
-    <b id="header"></b>
+<body class="app">
+  <header class="topbar">
+    <span class="brand"><svg width="34" height="20" viewBox="0 0 34 20" aria-hidden="true"><path d="M7 10H27" stroke="#E2382F" stroke-width="5"/><circle cx="7" cy="10" r="5.5" fill="#fff" stroke="#222" stroke-width="2.5"/><rect x="22" y="4.5" width="11" height="11" fill="#fff" stroke="#222" stroke-width="2.5"/></svg>맥락으로 뼈대 잡기</span>
+    <span class="tag">팀전</span>
+    <span id="header" class="bar" style="margin:0"></span>
+    <span class="spacer"></span>
+    <button id="summary-btn" class="hidden">시대 노선도 보기</button>
+  </header>
+  <div class="game">
+    <main class="game-main">
+      <p id="turn-line" class="turn-line"></p>
+      <p id="message" class="error" aria-live="polite"></p>
+      <div id="board"></div>
+    </main>
+    <aside class="game-side"><div id="reason-panel" class="panel hidden"></div><div id="cross-panel" class="panel hidden"></div><div id="why-panel" class="panel hidden"></div></aside>
   </div>
-  <p id="turn-line"></p>
-  <p id="message" class="error" aria-live="polite"></p>
-
-  <div id="reason-panel" class="panel hidden"></div>
-  <div id="board"></div>
-  <div id="cross-panel" class="panel hidden"></div>
-  <div id="why-panel" class="panel hidden"></div>
 
   <div id="deck-wrap">
     <div class="bar">
+      <b>카드</b>
       <span id="deck-hint" class="muted"></span>
-      <button id="hint-btn" class="hidden">힌트 (−1점)</button>
+      <span class="spacer"></span>
+      <button id="hint-btn" class="warn hidden">힌트 (−1점)</button>
     </div>
     <div id="deck" class="deck"></div>
   </div>

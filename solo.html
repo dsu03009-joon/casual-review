@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>맥락으로 뼈대 잡기 — 개인전</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+</head>
+<body class="app">
+  <header class="topbar">
+    <span class="brand"><svg width="34" height="20" viewBox="0 0 34 20" aria-hidden="true"><path d="M7 10H27" stroke="#E2382F" stroke-width="5"/><circle cx="7" cy="10" r="5.5" fill="#fff" stroke="#222" stroke-width="2.5"/><rect x="22" y="4.5" width="11" height="11" fill="#fff" stroke="#222" stroke-width="2.5"/></svg>맥락으로 뼈대 잡기</span>
+    <span class="tag">개인전</span>
+    <span id="header" class="bar" style="margin:0"></span>
+    <span class="spacer"></span>
+    <button id="summary-btn" class="hidden">시대 노선도 보기</button>
+  </header>
+  <div class="game">
+    <main class="game-main">
+      <p id="turn-line" class="turn-line"></p>
+      <p id="message" class="error" aria-live="polite"></p>
+      <div id="board"></div>
+    </main>
+    <aside class="game-side"><div id="cell-panel" class="panel hidden"></div></aside>
+  </div>
+
+  <div id="deck-wrap">
+    <div class="bar">
+      <b>카드</b>
+      <span id="deck-hint" class="muted"></span>
+      <span class="spacer"></span>
+      <button id="submit-btn" class="primary">제출</button>
+      <span id="submit-confirm" class="hidden">제출하면 더 고칠 수 없어요.
+        <button id="submit-yes" class="primary">제출하기</button>
+        <button id="submit-no">취소</button>
+      </span>
+    </div>
+    <div id="deck" class="deck"></div>
+  </div>
+  <script type="module" src="js/pages/solo.js"></script>
+</body>
+</html>

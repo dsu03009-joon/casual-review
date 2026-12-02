@@ -3,18 +3,52 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>인과 도식 복습 — 들어가기</title>
+  <title>맥락으로 뼈대 잡기 — 들어가기</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
   <link rel="stylesheet" href="css/base.css">
 </head>
 <body>
-  <h1>인과 도식 복습</h1>
-  <div class="panel" style="max-width: 420px">
-    <div class="bar"><label>방 코드 <input id="code" inputmode="numeric" maxlength="4" size="6"></label></div>
-    <div class="bar"><label>이름 <input id="name" maxlength="10"></label></div>
-    <div class="bar"><label>모둠 번호 <select id="team"><option value="">고르기</option></select></label></div>
-    <div class="bar"><button id="join" class="primary">들어가기</button></div>
-    <p id="error" class="error"></p>
-  </div>
+  <main class="join">
+    <div class="join-intro">
+      <div class="bar" style="margin:0">
+        <span class="brand" style="font-size:15px"><svg width="34" height="20" viewBox="0 0 34 20" aria-hidden="true"><path d="M7 10H27" stroke="#E2382F" stroke-width="5"/><circle cx="7" cy="10" r="5.5" fill="#fff" stroke="#222" stroke-width="2.5"/><rect x="22" y="4.5" width="11" height="11" fill="#fff" stroke="#222" stroke-width="2.5"/></svg><span class="muted">중학교 역사 · 시험 전 복습</span></span>
+      </div>
+      <h1>맥락으로<br>뼈대 잡기</h1>
+      <p>사건과 사건을 노선처럼 이어 빈칸을 채워요.<br>칸을 채울 때마다 다른 친구가 그 이유를 골라야 확정돼요.</p>
+      <svg viewBox="0 0 520 200" width="100%" style="max-width:520px" aria-hidden="true">
+        <path d="M0 140 H120 L180 80 H330" fill="none" stroke="#E2382F" stroke-width="12" stroke-linejoin="round"/>
+        <path d="M110 210 V170 L150 130 H240 L270 100 V80" fill="none" stroke="#1F6FB2" stroke-width="12" stroke-linejoin="round"/>
+        <path d="M330 80 H400" fill="none" stroke="#F3B400" stroke-width="12" stroke-dasharray="14 10"/>
+        <circle cx="120" cy="140" r="15" fill="#fff" stroke="#222" stroke-width="5"/>
+        <rect x="255" y="65" width="30" height="30" fill="#fff" stroke="#222" stroke-width="5"/>
+        <path d="M420 58 L442 98 H398 Z" fill="#fff" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+        <text x="96" y="182" font-size="16" font-weight="700" fill="#222">원인</text>
+        <text x="250" y="124" font-size="16" font-weight="700" fill="#222">사건</text>
+        <text x="402" y="124" font-size="16" font-weight="700" fill="#222">결과 ?</text>
+      </svg>
+    </div>
+    <div class="join-form">
+      <h2>들어가기</h2>
+      <div class="field">
+        <label for="code">방 코드</label>
+        <input id="code" inputmode="numeric" maxlength="4" autocomplete="off">
+        <span class="muted" style="font-size:13px">선생님 화면에 보이는 숫자 4자리</span>
+      </div>
+      <div class="field">
+        <label for="name">이름</label>
+        <input id="name" maxlength="10" autocomplete="off">
+      </div>
+      <div class="field" id="team-row" role="group" aria-labelledby="team-label">
+        <span class="field-label" id="team-label">모둠 노선</span>
+        <select id="team" class="hidden" aria-hidden="true" tabindex="-1"><option value="">고르기</option></select>
+        <div id="team-buttons" class="team-buttons"></div>
+      </div>
+      <button id="join" class="primary">들어가기</button>
+      <p id="error" class="error" aria-live="polite" style="margin:0"></p>
+    </div>
+  </main>
   <script type="module" src="js/pages/join.js"></script>
 </body>
 </html>

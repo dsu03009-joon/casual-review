@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>맥락으로 뼈대 잡기 — 직소</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+</head>
+<body class="app">
+  <header class="topbar">
+    <span class="brand"><svg width="34" height="20" viewBox="0 0 34 20" aria-hidden="true"><path d="M7 10H27" stroke="#E2382F" stroke-width="5"/><circle cx="7" cy="10" r="5.5" fill="#fff" stroke="#222" stroke-width="2.5"/><rect x="22" y="4.5" width="11" height="11" fill="#fff" stroke="#222" stroke-width="2.5"/></svg>맥락으로 뼈대 잡기</span>
+    <span class="tag">직소</span>
+    <span id="header" style="font-weight:700"></span>
+  </header>
+  <p id="turn-line" class="turn-line"></p>
+  <p id="message" class="error" aria-live="polite"></p>
+
+  <div id="choose-view" class="hidden">
+    <h2>어느 시기의 전문가가 될까요?</h2>
+    <div id="period-buttons" class="options"></div>
+    <ul id="choose-list"></ul>
+    <p id="choose-status"></p>
+  </div>
+
+  <div id="play-view" class="hidden">
+    <div id="tabs" class="bar hidden"></div>
+    <div class="game">
+      <main class="game-main"><div id="boards"></div></main>
+      <aside class="game-side"><div id="reason-panel" class="panel hidden"></div><div id="note-panel" class="panel hidden"></div><div id="cross-panel" class="panel hidden"></div><div id="why-panel" class="panel hidden"></div></aside>
+    </div>
+    <div id="deck-wrap">
+      <div class="bar">
+        <b>카드</b>
+        <span id="deck-hint" class="muted"></span>
+        <span class="spacer"></span>
+        <button id="hint-btn" class="warn hidden">힌트 (−1점)</button>
+      </div>
+      <div id="deck" class="deck"></div>
+    </div>
+  </div>
+  <script type="module" src="js/pages/jigsaw.js"></script>
+</body>
+</html>

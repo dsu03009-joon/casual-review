@@ -22,6 +22,16 @@ export const ERROR_MESSAGES = {
   'bad-team': '모둠 번호를 골라 주세요.',
   'name-taken': '그 이름은 이미 모둠에 있어요. 다른 이름을 써 주세요.',
   'team-full': '이 모둠은 이미 5명이에요.',
+  'wrong-mode': '이 방은 다른 방식의 활동이에요.',
+  submitted: '이미 제출했어요.',
+  'empty-submit': '카드를 하나 이상 넣고 제출해요.',
+  'no-card': '먼저 카드를 넣어요.',
+  'no-reason-step': '이 칸은 근거를 고르지 않아요.',
+  'not-expert': '이 칸은 그 시기 전문가가 넣어요.',
+  'bad-period': '시기를 골라 주세요.',
+  'wrong-phase': '지금은 시기를 바꿀 수 없어요.',
+  'too-long': '200자 안으로 써 주세요.',
+  'no-group': '들어갈 전문가 집단이 없어요. 선생님께 말해 주세요.',
 };
 
 export function errorMessage(code) {

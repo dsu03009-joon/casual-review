@@ -3,11 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>인과 도식 복습 — 관리</title>
+  <title>맥락으로 뼈대 잡기 — 관리</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
   <link rel="stylesheet" href="css/base.css">
 </head>
 <body>
-  <h1>인과 도식 복습 — 교사 관리 화면</h1>
+  <header class="topbar">
+    <h1 class="brand"><svg width="34" height="20" viewBox="0 0 34 20" aria-hidden="true"><path d="M7 10H27" stroke="#E2382F" stroke-width="5"/><circle cx="7" cy="10" r="5.5" fill="#fff" stroke="#222" stroke-width="2.5"/><rect x="22" y="4.5" width="11" height="11" fill="#fff" stroke="#222" stroke-width="2.5"/></svg>맥락으로 뼈대 잡기</h1>
+    <span class="tag">교사 관리</span>
+  </header>
 
   <section id="pin-section">
     <div class="bar">
@@ -21,7 +27,11 @@
     <h2>새 방 만들기</h2>
     <div class="bar">
       <label>반 이름 <input id="class-label" placeholder="2학년 3반"></label>
-      <label>도식 <select id="board-select"></select></label>
+      방식
+      <label><input type="radio" name="mode" value="team" checked> 팀전</label>
+      <label><input type="radio" name="mode" value="solo"> 개인전</label>
+      <label><input type="radio" name="mode" value="jigsaw"> 직소</label>
+      <label id="board-select-wrap">도식 <select id="board-select"></select></label>
       <button id="create-room" class="primary">방 만들기</button>
     </div>
     <h2>기존 방 열기</h2>
@@ -42,36 +52,83 @@
     <div class="bar">
       상태: <b id="status-text"></b>
       <button id="btn-start" class="primary">시작</button>
-      <button id="btn-pause">일시정지</button>
-      <button id="btn-end">종료</button>
+      <button id="btn-pause" class="warn">일시정지</button>
+      <button id="btn-end" class="danger">종료</button>
       <span id="end-confirm" class="hidden">종료하면 학생들이 더 이상 풀 수 없어요.
-        <button id="btn-end-yes" class="primary">정말 종료</button>
+        <button id="btn-end-yes" class="danger">정말 종료</button>
         <button id="btn-end-no">취소</button>
       </span>
+    </div>
+    <div data-modes="jigsaw" class="panel">
+      <div class="bar">
+        단계: <b id="phase-text"></b>
+        <button id="btn-expert">전문가 집단으로</button>
+        <button id="btn-home">모집단으로</button>
+        <span id="phase-error" class="error"></span>
+      </div>
+      <div class="bar">
+        <label>도식 <select id="jig-board"></select></label>
+        화살표 번호를 누르면:
+        <label><input type="radio" name="arrow-mode" value="why" checked> "왜 이어질까?"</label>
+        <label><input type="radio" name="arrow-mode" value="note"> 설명 문장 화살표(✎)</label>
+      </div>
+      <p id="jig-counts" class="muted"></p>
     </div>
     <div class="bar">
       <b id="blank-count"></b>
       <button id="all-blank">전체 비우기</button>
       <button id="all-show">전체 보이기</button>
       <button id="easy-blank">쉬운 칸만 비우기</button>
-      <label><input type="checkbox" id="opt-cross"> 시대 잇기 문제</label>
-      <label><input type="checkbox" id="opt-hints"> 힌트 허용</label>
+      <span data-modes="team jigsaw">
+        <label><input type="checkbox" id="opt-cross"> 시대 잇기 문제</label>
+        <label><input type="checkbox" id="opt-hints"> 힌트 허용</label>
+      </span>
+      <span data-modes="solo">
+        <label><input type="checkbox" id="opt-solo-reasons"> 근거 고르기 단계</label>
+        <label><input type="checkbox" id="opt-team-bonus"> 모둠 보너스</label>
+      </span>
+    </div>
+    <div class="bar" data-modes="solo">
+      <button id="add-missed">팀전에서 많이 틀린 칸 추가</button>
+      <label>비교할 팀전 방 코드 <input id="team-room-code" inputmode="numeric" maxlength="4" size="6" placeholder="자동"></label>
+      <span id="solo-note" class="muted"></span>
     </div>
     <p id="settings-note" class="muted"></p>
     <div id="board"></div>
 
-    <h2>모둠 현황</h2>
-    <table>
-      <thead><tr><th>모둠</th><th>접속 중</th><th>확정한 칸</th><th>점수</th><th>지금 차례</th></tr></thead>
-      <tbody id="team-rows"></tbody>
-    </table>
+    <div data-modes="jigsaw" id="jig-status"></div>
+    <div data-modes="team jigsaw">
+      <h2>모둠 현황</h2>
+      <table>
+        <thead><tr><th>모둠</th><th>접속 중</th><th>확정한 칸</th><th>점수</th><th>지금 차례</th></tr></thead>
+        <tbody id="team-rows"></tbody>
+      </table>
+    </div>
+
+    <div data-modes="solo">
+      <h2>학생 현황</h2>
+      <table>
+        <thead><tr><th>이름</th><th>접속</th><th>채운 칸</th><th>제출</th><th id="solo-score-head">점수</th></tr></thead>
+        <tbody id="player-rows"></tbody>
+      </table>
+      <div id="bonus-wrap" class="hidden">
+        <h3>모둠 보너스</h3>
+        <table>
+          <thead><tr><th>모둠</th><th>팀전 점수</th><th>개인전 평균</th><th>합계</th><th>개인전에 참여한 모둠원</th></tr></thead>
+          <tbody id="bonus-rows"></tbody>
+        </table>
+        <p id="bonus-note" class="muted"></p>
+      </div>
+    </div>
 
     <h2>결과</h2>
     <div class="bar"><button id="csv">CSV 내려받기</button></div>
-    <h3>많이 틀린 칸</h3>
-    <ol id="accuracy"></ol>
-    <h3>"왜 이어질까?" 학생 답</h3>
-    <div id="why-answers"></div>
+    <div data-modes="team jigsaw">
+      <h3>많이 틀린 칸</h3>
+      <ol id="accuracy"></ol>
+      <h3>"왜 이어질까?" 학생 답</h3>
+      <div id="why-answers"></div>
+    </div>
   </section>
 
   <script type="module" src="js/pages/admin.js"></script>

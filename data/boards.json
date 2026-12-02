@@ -179,7 +179,7 @@
      "detail": null
     },
     "og-pw-bg": {
-     "card": "이오니아 지방 폴리스의 반란을 아테네가 지원",
+     "card": "페르시아의 확장 중 그리스와의 접촉",
      "detail": null
     },
     "og-pw-proc": {
@@ -336,8 +336,20 @@
    "rows": [
     [
      {
+      "label": "왕정"
+     }
+    ],
+    [
+     {
       "node": "ro-monarchy"
-     },
+     }
+    ],
+    [
+     {
+      "label": "공화정"
+     }
+    ],
+    [
      {
       "group": {
        "id": "g-republic",
@@ -360,9 +372,6 @@
      },
      {
       "node": "ro-citizen"
-     },
-     {
-      "node": "ro-empire"
      }
     ],
     [
@@ -385,15 +394,34 @@
         }
        ]
       }
-     },
+     }
+    ],
+    [
      {
       "node": "ro-smallholders"
      }
     ],
     [
      {
-      "node": "ro-pax"
-     },
+      "node": "ro-gracchi"
+     }
+    ],
+    [
+     {
+      "node": "ro-caesar"
+     }
+    ],
+    [
+     {
+      "label": "제정"
+     }
+    ],
+    [
+     {
+      "node": "ro-empire"
+     }
+    ],
+    [
      {
       "group": {
        "id": "g-octavian",
@@ -409,12 +437,11 @@
         }
        ]
       }
-     },
+     }
+    ],
+    [
      {
-      "node": "ro-caesar"
-     },
-     {
-      "node": "ro-gracchi"
+      "node": "ro-pax"
      }
     ],
     [
@@ -433,7 +460,9 @@
         }
        ]
       }
-     },
+     }
+    ],
+    [
      {
       "group": {
        "id": "g-constantine",
