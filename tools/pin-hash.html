@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><title>관리 비밀번호 만들기</title><link rel="stylesheet" href="../css/base.css"></head>
+<body>
+  <h1>관리 비밀번호 만들기</h1>
+  <p>새 비밀번호를 쓰면 아래에 긴 글자가 나와요. 그 글자를 <code>js/config.js</code>의 <code>adminPinHash</code> 따옴표 안에 붙여 넣으세요.</p>
+  <div class="bar"><label>새 비밀번호 <input id="pin" type="text" autocomplete="off"></label></div>
+  <p><code id="out"></code></p>
+  <script type="module">
+    const out = document.getElementById('out');
+    document.getElementById('pin').addEventListener('input', async (e) => {
+      if (!e.target.value) { out.textContent = ''; return; }
+      const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(e.target.value));
+      out.textContent = [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1891 @@
+{
+ "version": 1,
+ "boards": [
+  {
+   "id": "orient-greece",
+   "title": "고대 — 오리엔트·그리스",
+   "period": "ancient",
+   "rows": [
+    [
+     {
+      "label": "오리엔트"
+     }
+    ],
+    [
+     {
+      "node": "og-assyria"
+     },
+     {
+      "group": {
+       "id": "g-persia",
+       "owner": "og-persia",
+       "slots": [
+        {
+         "label": "전성기",
+         "node": "og-persia-peak"
+        },
+        {
+         "label": "관용 정책",
+         "node": "og-persia-tolerance"
+        }
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "label": "그리스"
+     }
+    ],
+    [
+     {
+      "group": {
+       "id": "g-greece",
+       "owner": "og-greece",
+       "slots": [
+        {
+         "label": "지형",
+         "node": "og-terrain"
+        },
+        {
+         "label": "폴리스",
+         "node": "og-polis"
+        },
+        {
+         "label": "헬레네스",
+         "node": "og-hellenes"
+        }
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "node": "og-athens"
+     },
+     {
+      "node": "og-sparta"
+     }
+    ],
+    [
+     {
+      "group": {
+       "id": "g-persian-war",
+       "owner": "og-persian-war",
+       "slots": [
+        {
+         "label": "배경",
+         "node": "og-pw-bg"
+        },
+        {
+         "label": "과정",
+         "node": "og-pw-proc"
+        },
+        {
+         "label": "결과",
+         "node": "og-pw-res"
+        }
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "group": {
+       "id": "g-pelo-war",
+       "owner": "og-pelo-war",
+       "slots": [
+        {
+         "label": "배경",
+         "node": "og-pl-bg"
+        },
+        {
+         "label": "과정",
+         "node": "og-pl-proc"
+        },
+        {
+         "label": "결과",
+         "node": "og-pl-res"
+        }
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "group": {
+       "id": "g-macedon",
+       "owner": "og-macedon",
+       "slots": [
+        {
+         "label": "과정",
+         "node": "og-mac-proc"
+        },
+        {
+         "label": "정책",
+         "node": "og-mac-policy"
+        }
+       ]
+      }
+     },
+     {
+      "node": "og-hellenism"
+     }
+    ]
+   ],
+   "nodes": {
+    "og-assyria": {
+     "card": "아시리아",
+     "detail": "처음으로 오리엔트 통일, 강압적 통치로 오래가지 못함"
+    },
+    "og-persia": {
+     "card": "페르시아",
+     "detail": null
+    },
+    "og-persia-peak": {
+     "card": "다리우스 1세: 전국을 여러 주로 나누고 총독 파견, '왕의 길' 정비",
+     "detail": null
+    },
+    "og-persia-tolerance": {
+     "card": "정복지의 종교·관습 존중",
+     "detail": null
+    },
+    "og-greece": {
+     "card": "그리스",
+     "detail": null
+    },
+    "og-terrain": {
+     "card": "산지가 많고 평야가 좁음",
+     "detail": null
+    },
+    "og-polis": {
+     "card": "아크로폴리스·아고라 중심의 도시 국가",
+     "detail": null
+    },
+    "og-hellenes": {
+     "card": "같은 언어·신앙, 올림피아 제전으로 동족 의식 공유",
+     "detail": null
+    },
+    "og-athens": {
+     "card": "아테네",
+     "detail": "민회 중심의 직접 민주 정치(성인 남성 시민만 참여)"
+    },
+    "og-sparta": {
+     "card": "스파르타",
+     "detail": "소수 시민이 다수 피정복민을 지배, 엄격한 군사 교육"
+    },
+    "og-persian-war": {
+     "card": "페르시아 전쟁",
+     "detail": null
+    },
+    "og-pw-bg": {
+     "card": "이오니아 지방 폴리스의 반란을 아테네가 지원",
+     "detail": null
+    },
+    "og-pw-proc": {
+     "card": "마라톤 전투, 테르모필레 전투, 살라미스 해전",
+     "detail": null
+    },
+    "og-pw-res": {
+     "card": "그리스 승리, 아테네가 델로스 동맹을 이끌며 성장",
+     "detail": null
+    },
+    "og-pelo-war": {
+     "card": "펠로폰네소스 전쟁",
+     "detail": null
+    },
+    "og-pl-bg": {
+     "card": "아테네의 세력 확대에 스파르타가 반발",
+     "detail": null
+    },
+    "og-pl-proc": {
+     "card": "아테네(델로스 동맹) 대 스파르타(펠로폰네소스 동맹)",
+     "detail": null
+    },
+    "og-pl-res": {
+     "card": "스파르타 승리, 폴리스 전체가 쇠퇴",
+     "detail": null
+    },
+    "og-macedon": {
+     "card": "마케도니아의 확대",
+     "detail": null
+    },
+    "og-mac-proc": {
+     "card": "마케도니아의 그리스 정복, 알렉산드로스의 동방 원정(페르시아 정복, 인도 서북부까지)",
+     "detail": null
+    },
+    "og-mac-policy": {
+     "card": "동서 융합 정책: 정복지에 도시 건설, 그리스인 이주, 페르시아인과의 결혼 장려",
+     "detail": null
+    },
+    "og-hellenism": {
+     "card": "헬레니즘 문화",
+     "detail": "그리스 문화와 오리엔트 문화의 융합, 세계 시민주의"
+    }
+   },
+   "arrows": [
+    {
+     "id": "f-og-1",
+     "from": [
+      "og-greece"
+     ],
+     "to": "og-sparta",
+     "kind": "flow",
+     "reason": null,
+     "distractors": []
+    },
+    {
+     "id": "A1",
+     "from": [
+      "og-assyria"
+     ],
+     "to": "og-persia",
+     "kind": "normal",
+     "reason": "아시리아가 강압적 통치로 반발을 사 무너진 뒤, 페르시아가 오리엔트를 다시 통일했다",
+     "distractors": [
+      "아시리아가 페르시아에 영토를 평화롭게 넘겨주었다",
+      "페르시아가 아시리아의 관용 정책을 그대로 이어받았다"
+     ]
+    },
+    {
+     "id": "G1",
+     "from": [
+      "og-terrain"
+     ],
+     "to": "og-polis",
+     "kind": "normal",
+     "reason": "산이 많아 지역끼리 오가기 어려워, 곳곳에 독립된 도시 국가가 생겼다",
+     "distractors": [
+      "넓은 평야 덕분에 하나의 큰 왕국이 세워졌다",
+      "페르시아가 그리스를 여러 도시로 나누어 다스렸다"
+     ]
+    },
+    {
+     "id": "G2",
+     "from": [
+      "og-greece"
+     ],
+     "to": "og-athens",
+     "kind": "major",
+     "reason": "폴리스마다 따로 발전해, 아테네는 시민이 정치에 참여하는 민주 정치를, 스파르타는 군사 중심 체제를 갖추었다",
+     "distractors": [
+      "모든 폴리스가 똑같이 민주 정치를 받아들였다",
+      "페르시아가 두 폴리스의 정치 제도를 정해 주었다"
+     ]
+    },
+    {
+     "id": "G3",
+     "from": [
+      "og-athens",
+      "og-sparta"
+     ],
+     "to": "og-persian-war",
+     "kind": "major",
+     "reason": "페르시아의 영토 확장 과정에서 그리스를 침공했다.",
+     "distractors": [
+      "아테네가 페르시아 영토를 먼저 정복하려고 쳐들어갔다",
+      "스파르타가 페르시아와 손잡고 아테네를 공격했다"
+     ]
+    },
+    {
+     "id": "G4",
+     "from": [
+      "og-persian-war"
+     ],
+     "to": "og-pelo-war",
+     "kind": "major",
+     "reason": "전쟁 뒤 아테네가 델로스 동맹을 이끌며 세력을 키우자 스파르타 중심 동맹과 맞붙었다",
+     "distractors": [
+      "페르시아가 다시 쳐들어와 그리스 전체가 싸웠다",
+      "아테네가 페르시아 전쟁에서 져서 스파르타에 복수하려 했다"
+     ]
+    },
+    {
+     "id": "G5",
+     "from": [
+      "og-pelo-war"
+     ],
+     "to": "og-macedon",
+     "kind": "major",
+     "reason": "오랜 전쟁으로 폴리스들이 약해진 틈에 북쪽의 마케도니아가 그리스를 정복했다",
+     "distractors": [
+      "폴리스들이 스스로 마케도니아에 통치를 맡겼다",
+      "승리한 아테네가 마케도니아까지 차지했다"
+     ]
+    },
+    {
+     "id": "G6",
+     "from": [
+      "og-mac-policy"
+     ],
+     "to": "og-hellenism",
+     "kind": "normal",
+     "reason": "정복지에 그리스인을 옮겨 살게 하고 동서 융합을 장려해, 그리스와 오리엔트 문화가 섞였다",
+     "distractors": [
+      "그리스 문화만 강요해 오리엔트 문화가 사라졌다",
+      "로마 문화가 동방으로 퍼져 생겨났다"
+     ]
+    }
+   ],
+   "teacherNotes": []
+  },
+  {
+   "id": "rome",
+   "title": "고대 — 로마",
+   "period": "ancient",
+   "rows": [
+    [
+     {
+      "node": "ro-monarchy"
+     },
+     {
+      "group": {
+       "id": "g-republic",
+       "owner": "ro-republic",
+       "slots": [
+        {
+         "label": "집정관",
+         "node": "ro-consul"
+        },
+        {
+         "label": "원로원",
+         "node": "ro-senate"
+        },
+        {
+         "label": "민회",
+         "node": "ro-assembly"
+        }
+       ]
+      }
+     },
+     {
+      "node": "ro-citizen"
+     },
+     {
+      "node": "ro-empire"
+     }
+    ],
+    [
+     {
+      "group": {
+       "id": "g-punic",
+       "owner": "ro-punic",
+       "slots": [
+        {
+         "label": "배경",
+         "node": "ro-punic-bg"
+        },
+        {
+         "label": "과정",
+         "node": "ro-punic-proc"
+        },
+        {
+         "label": "결과",
+         "node": "ro-punic-res"
+        }
+       ]
+      }
+     },
+     {
+      "node": "ro-smallholders"
+     }
+    ],
+    [
+     {
+      "node": "ro-pax"
+     },
+     {
+      "group": {
+       "id": "g-octavian",
+       "owner": "ro-octavian",
+       "slots": [
+        {
+         "label": "칭호",
+         "node": "ro-oct-title"
+        },
+        {
+         "label": "업적",
+         "node": "ro-oct-deed"
+        }
+       ]
+      }
+     },
+     {
+      "node": "ro-caesar"
+     },
+     {
+      "node": "ro-gracchi"
+     }
+    ],
+    [
+     {
+      "group": {
+       "id": "g-crisis",
+       "owner": "ro-crisis",
+       "slots": [
+        {
+         "label": "내부",
+         "node": "ro-crisis-in"
+        },
+        {
+         "label": "외부",
+         "node": "ro-crisis-out"
+        }
+       ]
+      }
+     },
+     {
+      "group": {
+       "id": "g-constantine",
+       "owner": "ro-constantine",
+       "slots": [
+        {
+         "label": "천도",
+         "node": "ro-con-capital"
+        },
+        {
+         "label": "밀라노 칙령",
+         "node": "ro-con-milan"
+        }
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "node": "ro-split"
+     }
+    ],
+    [
+     {
+      "node": "ro-west-fall"
+     },
+     {
+      "group": {
+       "id": "g-east",
+       "owner": "ro-east",
+       "slots": [
+        {
+         "label": "전성기",
+         "node": "ro-east-peak"
+        },
+        {
+         "label": "성상 숭배 금지령",
+         "node": "ro-icon-ban"
+        },
+        {
+         "label": "영향",
+         "node": "ro-icon-effect"
+        },
+        {
+         "label": "문화",
+         "node": "ro-east-culture"
+        }
+       ]
+      }
+     }
+    ]
+   ],
+   "nodes": {
+    "ro-monarchy": {
+     "card": "왕정",
+     "detail": null
+    },
+    "ro-republic": {
+     "card": "공화정",
+     "detail": null
+    },
+    "ro-consul": {
+     "card": "임기 1년의 최고 관리 2명(왕정적 요소)",
+     "detail": null
+    },
+    "ro-senate": {
+     "card": "귀족 중심의 실질적 권력 기구(귀족정적 요소)",
+     "detail": null
+    },
+    "ro-assembly": {
+     "card": "시민이 참여하는 회의(민주정적 요소)",
+     "detail": null
+    },
+    "ro-citizen": {
+     "card": "시민권 확대",
+     "detail": "평민의 권리 신장: 호민관"
+    },
+    "ro-empire": {
+     "card": "제정",
+     "detail": null
+    },
+    "ro-punic": {
+     "card": "포에니 전쟁",
+     "detail": null
+    },
+    "ro-punic-bg": {
+     "card": "이탈리아 반도를 통일한 로마가 지중해 패권을 두고 카르타고와 대립",
+     "detail": null
+    },
+    "ro-punic-proc": {
+     "card": "한니발의 이탈리아 침입, 끝내 로마 승리",
+     "detail": null
+    },
+    "ro-punic-res": {
+     "card": "지중해 장악, 라티푼디움(노예를 부리는 대농장) 확대",
+     "detail": null
+    },
+    "ro-smallholders": {
+     "card": "자영농 몰락",
+     "detail": "중소 농민이 땅을 잃고 도시 빈민이 됨"
+    },
+    "ro-gracchi": {
+     "card": "그라쿠스 형제의 개혁",
+     "detail": "귀족의 토지 소유를 제한해 농민에게 나눠 주려 했으나 실패"
+    },
+    "ro-caesar": {
+     "card": "카이사르",
+     "detail": "갈리아 원정으로 인기, 정권 장악 후 독재 → 암살"
+    },
+    "ro-octavian": {
+     "card": "옥타비아누스",
+     "detail": null
+    },
+    "ro-oct-title": {
+     "card": "원로원으로부터 '아우구스투스(존엄한 자)' 칭호",
+     "detail": null
+    },
+    "ro-oct-deed": {
+     "card": "사실상 황제가 되어 제정 시작",
+     "detail": null
+    },
+    "ro-pax": {
+     "card": "팍스 로마나",
+     "detail": "약 200년 동안 이어진 평화와 번영"
+    },
+    "ro-crisis": {
+     "card": "3세기 위기",
+     "detail": null
+    },
+    "ro-crisis-in": {
+     "card": "군대가 황제를 세우고 바꾸는 혼란(군인 황제 시대)",
+     "detail": null
+    },
+    "ro-crisis-out": {
+     "card": "이민족의 침입",
+     "detail": null
+    },
+    "ro-constantine": {
+     "card": "콘스탄티누스",
+     "detail": null
+    },
+    "ro-con-capital": {
+     "card": "수도를 비잔티움(콘스탄티노폴리스)으로 옮김",
+     "detail": null
+    },
+    "ro-con-milan": {
+     "card": "313년 크리스트교 공인",
+     "detail": null
+    },
+    "ro-split": {
+     "card": "제국의 동서 분열",
+     "detail": "395년 테오도시우스 황제가 죽은 뒤 동·서로 나뉨"
+    },
+    "ro-west-fall": {
+     "card": "서로마 멸망",
+     "detail": "476년 게르만 용병 대장 오도아케르에게 멸망"
+    },
+    "ro-east": {
+     "card": "동로마",
+     "detail": null
+    },
+    "ro-east-peak": {
+     "card": "유스티니아누스 대제: 옛 로마 영토 상당 부분 회복, 법전 편찬, 성 소피아 성당 재건",
+     "detail": null
+    },
+    "ro-icon-ban": {
+     "card": "726년 동로마 황제 레오 3세가 성상 숭배를 금지",
+     "detail": null
+    },
+    "ro-icon-effect": {
+     "card": "로마 교황과 대립, 동서 교회 분열(1054)의 원인",
+     "detail": null
+    },
+    "ro-east-culture": {
+     "card": "그리스 정교, 성 소피아 성당(비잔티움 양식)",
+     "detail": null
+    }
+   },
+   "arrows": [
+    {
+     "id": "f-ro-1",
+     "from": [
+      "ro-monarchy"
+     ],
+     "to": "ro-republic",
+     "kind": "flow",
+     "reason": null,
+     "distractors": []
+    },
+    {
+     "id": "f-ro-2",
+     "from": [
+      "ro-republic"
+     ],
+     "to": "ro-empire",
+     "kind": "flow",
+     "reason": null,
+     "distractors": []
+    },
+    {
+     "id": "f-ro-4",
+     "from": [
+      "ro-split"
+     ],
+     "to": "ro-east",
+     "kind": "flow",
+     "reason": null,
+     "distractors": []
+    },
+    {
+     "id": "R1",
+     "from": [
+      "ro-republic"
+     ],
+     "to": "ro-punic",
+     "kind": "major",
+     "reason": "공화정을 갖추고 이탈리아 반도를 통일한 로마가 지중해로 나아가며 카르타고와 충돌했다",
+     "distractors": [
+      "카르타고가 로마의 왕정을 되살리려고 쳐들어왔다",
+      "로마가 페르시아를 정복하려다 카르타고와 맞붙었다"
+     ]
+    },
+    {
+     "id": "R2",
+     "from": [
+      "ro-punic-res"
+     ],
+     "to": "ro-smallholders",
+     "kind": "normal",
+     "reason": "농민이 오랜 전쟁에 나가 있는 동안 귀족이 노예를 부리는 대농장을 넓혀, 자영농이 땅을 잃었다",
+     "distractors": [
+      "정복지에서 들어온 노예가 모두 자영농이 되었다",
+      "전쟁에 져서 농토를 카르타고에 빼앗겼다"
+     ]
+    },
+    {
+     "id": "R3",
+     "from": [
+      "ro-smallholders"
+     ],
+     "to": "ro-gracchi",
+     "kind": "normal",
+     "reason": "자영농이 줄면 군대를 이룰 시민도 줄어들어, 그라쿠스 형제가 귀족의 땅을 제한해 농민에게 나눠 주려 했다",
+     "distractors": [
+      "귀족들이 스스로 땅을 나눠 주자고 요구했다",
+      "카르타고의 요구로 토지를 개혁했다"
+     ]
+    },
+    {
+     "id": "R4",
+     "from": [
+      "ro-gracchi"
+     ],
+     "to": "ro-caesar",
+     "kind": "normal",
+     "reason": "개혁이 귀족의 반대로 실패하고 혼란이 이어지자, 군대를 거느린 정치가들이 힘을 키웠고 그중 카이사르가 권력을 잡았다",
+     "distractors": [
+      "개혁이 성공해 평화가 오자 카이사르가 왕으로 추대되었다",
+      "민회가 카이사르를 뽑아 공화정이 더 튼튼해졌다"
+     ]
+    },
+    {
+     "id": "R5",
+     "from": [
+      "ro-caesar"
+     ],
+     "to": "ro-octavian",
+     "kind": "normal",
+     "reason": "독재를 경계한 세력에게 카이사르가 암살된 뒤, 옥타비아누스가 경쟁자를 물리치고 권력을 잡아 사실상 황제가 되었다",
+     "distractors": [
+      "카이사르가 옥타비아누스에게 왕위를 물려주었다",
+      "옥타비아누스가 민회에 권력을 돌려주어 민주 정치를 열었다"
+     ]
+    },
+    {
+     "id": "R6",
+     "from": [
+      "ro-octavian"
+     ],
+     "to": "ro-pax",
+     "kind": "normal",
+     "reason": "황제 중심의 안정된 통치가 자리 잡으며 약 200년 동안 평화와 번영이 이어졌다",
+     "distractors": [
+      "공화정으로 돌아가 정치 갈등이 사라졌다",
+      "이민족이 로마의 평화를 지켜 주었다"
+     ]
+    },
+    {
+     "id": "R7",
+     "from": [
+      "ro-pax"
+     ],
+     "to": "ro-crisis",
+     "kind": "normal",
+     "reason": "평화가 끝나고 군대가 황제를 마음대로 세우는 혼란과 이민족 침입이 겹쳤다",
+     "distractors": [
+      "크리스트교가 공인되어 혼란이 일어났다",
+      "카르타고가 다시 쳐들어왔다"
+     ]
+    },
+    {
+     "id": "R8",
+     "from": [
+      "ro-crisis"
+     ],
+     "to": "ro-constantine",
+     "kind": "major",
+     "reason": "혼란을 수습하려고 수도를 동쪽으로 옮기고 크리스트교를 공인해 제국을 하나로 묶으려 했다",
+     "distractors": [
+      "위기를 피해 수도를 로마로 다시 옮겼다",
+      "크리스트교를 금지해 전통 신앙으로 통합하려 했다"
+     ]
+    },
+    {
+     "id": "R9",
+     "from": [
+      "ro-constantine"
+     ],
+     "to": "ro-split",
+     "kind": "normal",
+     "reason": "넓은 제국을 한 황제가 다스리기 어려워, 테오도시우스 황제가 죽은 뒤 동·서로 나뉘었다",
+     "distractors": [
+      "콘스탄티누스가 두 아들에게 나눠 주려고 분열시켰다",
+      "크리스트교를 믿는 지역과 안 믿는 지역으로 나뉘었다"
+     ]
+    },
+    {
+     "id": "R10",
+     "from": [
+      "ro-split"
+     ],
+     "to": "ro-west-fall",
+     "kind": "normal",
+     "reason": "게르만족의 대이동으로 흔들리던 서로마는 476년 게르만 용병 대장 오도아케르에게 멸망했다",
+     "distractors": [
+      "동로마가 서로마를 정복했다",
+      "페르시아의 침입으로 멸망했다"
+     ]
+    },
+    {
+     "id": "R11",
+     "from": [
+      "ro-icon-ban"
+     ],
+     "to": "ro-icon-effect",
+     "kind": "normal",
+     "reason": "성상을 포교에 쓰던 로마 교황이 반발해, 동서 교회가 갈라지는 계기가 되었다",
+     "distractors": [
+      "교황이 금지령을 먼저 요구해 두 교회가 더 가까워졌다",
+      "금지령으로 크리스트교가 처음 공인되었다"
+     ]
+    }
+   ],
+   "teacherNotes": []
+  },
+  {
+   "id": "medieval",
+   "title": "중세",
+   "period": "medieval",
+   "rows": [
+    [
+     {
+      "node": "md-migration"
+     },
+     {
+      "node": "md-west-fall"
+     },
+     {
+      "group": {
+       "id": "g-frank",
+       "owner": "md-frank",
+       "slots": [
+        {
+         "label": "이동",
+         "node": "md-frank-move"
+        },
+        {
+         "label": "종교",
+         "node": "md-frank-faith"
+        }
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "node": "md-charlemagne"
+     },
+     {
+      "group": {
+       "id": "g-pope",
+       "owner": "md-pope",
+       "slots": [
+        {
+         "label": "처지",
+         "node": "md-pope-situation"
+        }
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "group": {
+       "id": "g-verdun",
+       "owner": "md-verdun",
+       "slots": [
+        {
+         "label": "동",
+         "node": "md-east-frank"
+        },
+        {
+         "label": "중",
+         "node": "md-mid-frank"
+        },
+        {
+         "label": "서",
+         "node": "md-west-frank"
+        }
+       ]
+      }
+     },
+     {
+      "node": "md-invasions"
+     }
+    ],
+    [
+     {
+      "node": "md-feudal"
+     },
+     {
+      "node": "md-lord"
+     },
+     {
+      "node": "md-vassal"
+     },
+     {
+      "node": "md-serf"
+     }
+    ],
+    [
+     {
+      "node": "md-otto"
+     },
+     {
+      "group": {
+       "id": "g-church",
+       "owner": "md-church",
+       "slots": [
+        {
+         "label": "부패",
+         "node": "md-church-corrupt"
+        },
+        {
+         "label": "성직자 임명 금지",
+         "node": "md-investiture-ban"
+        }
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "node": "md-canossa"
+     },
+     {
+      "node": "md-worms"
+     },
+     {
+      "node": "md-papal"
+     }
+    ],
+    [
+     {
+      "group": {
+       "id": "g-crusades",
+       "owner": "md-crusades",
+       "slots": [
+        {
+         "label": "배경",
+         "node": "md-cr-bg"
+        },
+        {
+         "label": "계기",
+         "node": "md-cr-trigger"
+        },
+        {
+         "label": "결과",
+         "node": "md-cr-res"
+        }
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "node": "md-trade"
+     },
+     {
+      "node": "md-commerce"
+     }
+    ],
+    [
+     {
+      "node": "md-guild"
+     },
+     {
+      "node": "md-money"
+     }
+    ],
+    [
+     {
+      "node": "md-manor-collapse"
+     },
+     {
+      "node": "md-plague"
+     },
+     {
+      "node": "md-church-decline"
+     }
+    ],
+    [
+     {
+      "node": "md-hundred"
+     },
+     {
+      "node": "md-nobles"
+     },
+     {
+      "node": "md-king"
+     }
+    ],
+    [
+     {
+      "node": "md-end"
+     }
+    ]
+   ],
+   "nodes": {
+    "md-migration": {
+     "card": "게르만족의 이동",
+     "detail": null
+    },
+    "md-west-fall": {
+     "card": "서로마 멸망",
+     "detail": null
+    },
+    "md-frank": {
+     "card": "프랑크 왕국",
+     "detail": null
+    },
+    "md-frank-move": {
+     "card": "멀리 이동하지 않고 원래 근거지를 지킴",
+     "detail": null
+    },
+    "md-frank-faith": {
+     "card": "로마 가톨릭으로 개종, 로마인·교회의 지지",
+     "detail": null
+    },
+    "md-charlemagne": {
+     "card": "카롤루스 대제",
+     "detail": "서유럽 대부분 통일, 800년 교황에게 서로마 황제의 관을 받음"
+    },
+    "md-pope": {
+     "card": "로마 교황",
+     "detail": null
+    },
+    "md-pope-situation": {
+     "card": "동로마 황제와 대립(성상 숭배 금지령), 외부 세력의 위협",
+     "detail": null
+    },
+    "md-verdun": {
+     "card": "베르됭·메르센 조약",
+     "detail": "카롤루스 사후 왕국이 동·중·서 프랑크로 나뉨"
+    },
+    "md-east-frank": {
+     "card": "동 프랑크",
+     "detail": null
+    },
+    "md-mid-frank": {
+     "card": "중 프랑크",
+     "detail": null
+    },
+    "md-west-frank": {
+     "card": "서 프랑크",
+     "detail": null
+    },
+    "md-invasions": {
+     "card": "이민족 침입",
+     "detail": "노르만족(바이킹) 등"
+    },
+    "md-feudal": {
+     "card": "봉건제·장원제",
+     "detail": null
+    },
+    "md-lord": {
+     "card": "주군",
+     "detail": "봉토를 주고 충성·군역을 받는 쌍무적 계약 관계"
+    },
+    "md-vassal": {
+     "card": "봉신 = 영주",
+     "detail": null
+    },
+    "md-serf": {
+     "card": "농노",
+     "detail": "영주가 다스리는 장원, 농노는 부역·세금을 바치고 이동의 자유가 없음"
+    },
+    "md-otto": {
+     "card": "오토 1세, 신성 로마 제국",
+     "detail": "동 프랑크의 왕, 962년 교황에게 황제의 관을 받아 신성 로마 제국 시작"
+    },
+    "md-church": {
+     "card": "교회",
+     "detail": null
+    },
+    "md-church-corrupt": {
+     "card": "성직 매매, 성직자의 세속화",
+     "detail": null
+    },
+    "md-investiture-ban": {
+     "card": "교황 그레고리우스 7세가 세속 군주의 성직자 임명을 금지(서임권 다툼)",
+     "detail": null
+    },
+    "md-canossa": {
+     "card": "카노사의 굴욕",
+     "detail": "1077년 파문당한 하인리히 4세가 교황에게 용서를 빈 사건"
+    },
+    "md-worms": {
+     "card": "보름스 협약",
+     "detail": "1122년 서임권 다툼 마무리, 성직자 임명권이 교회에 있음을 인정"
+    },
+    "md-papal": {
+     "card": "교황권 강화",
+     "detail": "카노사의 굴욕과 보름스 협약을 거치며 교황의 권위가 황제보다 높아짐(절정: 인노켄티우스 3세)"
+    },
+    "md-crusades": {
+     "card": "십자군",
+     "detail": null
+    },
+    "md-cr-bg": {
+     "card": "교황권 강화, 서유럽의 인구 증가와 영토·상업에 대한 관심",
+     "detail": null
+    },
+    "md-cr-trigger": {
+     "card": "셀주크 튀르크의 예루살렘 점령, 비잔티움 황제의 지원 요청",
+     "detail": null
+    },
+    "md-cr-res": {
+     "card": "성지 회복 실패, 교황 권위 하락, 동방 무역 발달",
+     "detail": null
+    },
+    "md-trade": {
+     "card": "지중해 무역 발달",
+     "detail": "베네치아·제노바 등 이탈리아 도시가 동방 무역으로 번성"
+    },
+    "md-commerce": {
+     "card": "상공업·도시 발달",
+     "detail": null
+    },
+    "md-guild": {
+     "card": "길드",
+     "detail": "상인·수공업자의 동업 조합"
+    },
+    "md-money": {
+     "card": "화폐 경제 확산",
+     "detail": null
+    },
+    "md-plague": {
+     "card": "흑사병",
+     "detail": "14세기 유럽 인구의 3분의 1 이상 사망"
+    },
+    "md-manor-collapse": {
+     "card": "장원 해체",
+     "detail": null
+    },
+    "md-church-decline": {
+     "card": "교회(교황) 권위 하락",
+     "detail": null
+    },
+    "md-hundred": {
+     "card": "백년 전쟁",
+     "detail": "1337~1453년 영국과 프랑스의 전쟁, 화약 무기 사용"
+    },
+    "md-nobles": {
+     "card": "제후·기사 몰락",
+     "detail": "전쟁으로 제후·기사 세력이 크게 약해짐"
+    },
+    "md-king": {
+     "card": "왕권 강화",
+     "detail": "왕이 나라 전체를 직접 다스리는 중앙 집권의 바탕"
+    },
+    "md-end": {
+     "card": "중세 질서 쇠퇴",
+     "detail": null
+    }
+   },
+   "arrows": [
+    {
+     "id": "f-md-1",
+     "from": [
+      "md-invasions"
+     ],
+     "to": "md-feudal",
+     "kind": "flow",
+     "reason": null,
+     "distractors": []
+    },
+    {
+     "id": "f-md-2",
+     "from": [
+      "md-vassal"
+     ],
+     "to": "md-serf",
+     "kind": "flow",
+     "reason": null,
+     "distractors": []
+    },
+    {
+     "id": "f-md-3",
+     "from": [
+      "md-worms"
+     ],
+     "to": "md-papal",
+     "kind": "flow",
+     "reason": null,
+     "distractors": []
+    },
+    {
+     "id": "M1",
+     "from": [
+      "md-migration"
+     ],
+     "to": "md-west-fall",
+     "kind": "normal",
+     "reason": "훈족에게 밀려 로마 영토로 들어온 게르만족이 힘을 키워, 게르만 용병 대장이 서로마를 무너뜨렸다",
+     "distractors": [
+      "게르만족이 동로마와 손잡고 서로마를 사들였다",
+      "게르만족이 로마를 피해 동쪽으로 떠나자 서로마가 비었다"
+     ]
+    },
+    {
+     "id": "M2",
+     "from": [
+      "md-west-fall"
+     ],
+     "to": "md-frank",
+     "kind": "normal",
+     "reason": "서로마가 무너진 자리에 여러 게르만 왕국이 세워졌고, 그중 프랑크 왕국이 가장 크게 성장했다",
+     "distractors": [
+      "동로마가 서로마 땅에 프랑크 왕국을 세웠다",
+      "로마인들이 로마를 되살리려고 프랑크 왕국을 세웠다"
+     ]
+    },
+    {
+     "id": "M3",
+     "from": [
+      "md-frank"
+     ],
+     "to": "md-charlemagne",
+     "kind": "major",
+     "reason": "근거지를 지키며 세력을 모으고 로마 가톨릭으로 개종해 교회의 지지를 얻어, 카롤루스 때 서유럽 대부분을 통일했다",
+     "distractors": [
+      "멀리 이동해 동로마를 정복하며 강해졌다",
+      "이슬람교를 받아들여 이슬람 세력과 손잡았다"
+     ]
+    },
+    {
+     "id": "M4",
+     "from": [
+      "md-pope"
+     ],
+     "to": "md-charlemagne",
+     "kind": "normal",
+     "reason": "동로마 황제와 대립하고 외부 위협을 받던 교황이 보호자가 필요해 카롤루스에게 서로마 황제의 관을 씌워 주었다",
+     "distractors": [
+      "카롤루스가 교황을 몰아내고 스스로 관을 썼다",
+      "동로마 황제가 카롤루스를 서로마 황제로 임명했다"
+     ]
+    },
+    {
+     "id": "M5",
+     "from": [
+      "md-charlemagne"
+     ],
+     "to": "md-verdun",
+     "kind": "normal",
+     "reason": "카롤루스가 죽은 뒤 손자들의 상속 다툼 끝에 조약을 맺어 왕국이 셋으로 나뉘었다",
+     "distractors": [
+      "노르만족이 쳐들어와 왕국을 셋으로 쪼갰다",
+      "교황이 왕국을 셋으로 나누라고 명령했다"
+     ]
+    },
+    {
+     "id": "M6",
+     "from": [
+      "md-verdun",
+      "md-invasions"
+     ],
+     "to": "md-feudal",
+     "kind": "major",
+     "reason": "왕국이 나뉘어 왕권이 약한데 이민족 침입이 잇따르자, 힘 있는 사람에게 땅을 주고 보호받는 관계가 생겼다",
+     "distractors": [
+      "왕권이 강해져 왕이 모든 땅을 직접 다스렸다",
+      "상공업이 발달해 돈으로 군대를 사게 되었다"
+     ]
+    },
+    {
+     "id": "M7",
+     "from": [
+      "md-lord"
+     ],
+     "to": "md-vassal",
+     "kind": "normal",
+     "reason": "주군은 봉신에게 봉토를 주고, 봉신은 충성과 군사적 봉사를 약속하는 쌍무적 계약을 맺었다",
+     "distractors": [
+      "봉신이 주군에게 돈을 내고 땅을 사는 관계였다",
+      "주군이 일방적으로 명령하고 봉신은 아무것도 받지 않았다"
+     ]
+    },
+    {
+     "id": "M8",
+     "from": [
+      "md-vassal"
+     ],
+     "to": "md-serf",
+     "kind": "normal",
+     "reason": "영주는 장원을 다스리고, 농노는 영주의 땅을 경작하며 부역과 세금을 바쳤다",
+     "distractors": [
+      "농노는 자유롭게 장원을 떠나 도시로 갈 수 있었다",
+      "농노는 영주와 계약을 맺은 기사였다"
+     ]
+    },
+    {
+     "id": "M9",
+     "from": [
+      "md-east-frank"
+     ],
+     "to": "md-otto",
+     "kind": "normal",
+     "reason": "동 프랑크의 오토 1세가 이민족을 막고 교황을 도운 대가로 황제의 관을 받았다",
+     "distractors": [
+      "서 프랑크의 왕이 신성 로마 제국을 세웠다",
+      "오토 1세가 동로마 황제가 되었다"
+     ]
+    },
+    {
+     "id": "M10",
+     "from": [
+      "md-otto",
+      "md-church"
+     ],
+     "to": "md-canossa",
+     "kind": "major",
+     "reason": "교회가 부패하자 교황이 세속 군주의 성직자 임명을 금지했고, 이에 맞선 황제가 파문당해 교황에게 용서를 빌었다",
+     "distractors": [
+      "황제가 교황을 굴복시켜 성직자 임명권을 차지했다",
+      "교황이 십자군을 일으키라고 황제를 압박했다"
+     ]
+    },
+    {
+     "id": "M11",
+     "from": [
+      "md-canossa"
+     ],
+     "to": "md-worms",
+     "kind": "normal",
+     "reason": "카노사의 굴욕으로 불거진 서임권 다툼이 보름스 협약으로 마무리되며 성직자 임명권이 교회에 있음이 인정되어, 교황의 권위가 황제보다 높아졌다",
+     "distractors": [
+      "보름스 협약으로 황제가 성직자 임명권을 독차지했다",
+      "카노사의 굴욕 뒤 교황이 황제에게 사과하며 권위가 떨어졌다"
+     ]
+    },
+    {
+     "id": "M12",
+     "from": [
+      "md-papal"
+     ],
+     "to": "md-crusades",
+     "kind": "major",
+     "reason": "권위가 높아진 교황이 셀주크 튀르크의 성지 점령을 계기로 서유럽 전체에 성지 회복 원정을 호소했다",
+     "distractors": [
+      "보름스 협약에서 교황과 황제가 십자군을 약속했다",
+      "왕들이 교황의 반대를 무릅쓰고 원정을 떠났다"
+     ]
+    },
+    {
+     "id": "M13",
+     "from": [
+      "md-cr-res"
+     ],
+     "to": "md-trade",
+     "kind": "normal",
+     "reason": "원정길을 따라 동방과의 교류가 늘고, 이탈리아 도시들이 동방 무역으로 번성했다",
+     "distractors": [
+      "원정 실패로 지중해 무역이 끊겼다",
+      "원정 때문에 바닷길이 막혀 육상 무역만 남았다"
+     ]
+    },
+    {
+     "id": "M14",
+     "from": [
+      "md-trade"
+     ],
+     "to": "md-commerce",
+     "kind": "normal",
+     "reason": "무역으로 물건과 사람이 오가자 상공업이 활발해지고 도시가 성장했다",
+     "distractors": [
+      "무역이 늘자 사람들이 도시를 떠나 장원으로 돌아갔다",
+      "교회가 무역 이익으로 도시를 새로 지었다"
+     ]
+    },
+    {
+     "id": "M15",
+     "from": [
+      "md-commerce"
+     ],
+     "to": "md-guild",
+     "kind": "normal",
+     "reason": "도시의 상인과 수공업자가 서로의 이익을 지키려고 동업 조합을 만들었다",
+     "distractors": [
+      "영주가 농노를 관리하려고 만든 조직이다",
+      "교회가 성직자를 뽑기 위해 만든 조직이다"
+     ]
+    },
+    {
+     "id": "M16",
+     "from": [
+      "md-commerce"
+     ],
+     "to": "md-money",
+     "kind": "normal",
+     "reason": "거래가 늘면서 물건끼리 바꾸기보다 화폐로 사고파는 일이 많아졌다",
+     "distractors": [
+      "상공업이 줄어 물물 교환으로 돌아갔다",
+      "교황이 화폐 사용을 명령했다"
+     ]
+    },
+    {
+     "id": "M17",
+     "from": [
+      "md-money"
+     ],
+     "to": "md-manor-collapse",
+     "kind": "normal",
+     "reason": "영주가 노동 대신 화폐로 지대를 받거나 돈을 받고 농노를 해방하면서 장원의 결속이 약해졌다",
+     "distractors": [
+      "화폐가 늘자 영주가 농노를 더 많이 사들였다",
+      "농노가 돈을 모아 모두 영주가 되었다"
+     ]
+    },
+    {
+     "id": "M18",
+     "from": [
+      "md-plague"
+     ],
+     "to": "md-manor-collapse",
+     "kind": "normal",
+     "reason": "인구가 크게 줄어 일손이 부족해지자 농노의 지위가 오르고 영주의 지배가 약해졌다",
+     "distractors": [
+      "흑사병으로 농노가 늘어 영주의 힘이 세졌다",
+      "영주들이 흑사병을 피해 십자군에 나섰다"
+     ]
+    },
+    {
+     "id": "M19",
+     "from": [
+      "md-cr-res"
+     ],
+     "to": "md-church-decline",
+     "kind": "normal",
+     "reason": "교황이 앞장선 원정이 실패로 끝나자 교황의 권위가 떨어졌다",
+     "distractors": [
+      "십자군이 성지를 영원히 되찾아 교황 권위가 올랐다",
+      "왕들이 교황 대신 원정을 이끌어 교회가 부자가 되었다"
+     ]
+    },
+    {
+     "id": "M20",
+     "from": [
+      "md-plague"
+     ],
+     "to": "md-church-decline",
+     "kind": "normal",
+     "reason": "교회가 흑사병을 막지 못하고 성직자도 많이 죽자 사람들이 교회를 의심하게 되었다",
+     "distractors": [
+      "흑사병을 이겨낸 교회에 사람들이 몰려들었다",
+      "교황이 흑사병을 핑계로 황제를 파문했다"
+     ]
+    },
+    {
+     "id": "M21",
+     "from": [
+      "md-hundred"
+     ],
+     "to": "md-nobles",
+     "kind": "normal",
+     "reason": "오랜 전쟁으로 많은 제후·기사가 죽거나 힘을 잃었고, 화약 무기가 쓰이며 기사의 역할이 줄었다",
+     "distractors": [
+      "전쟁에 이긴 기사들이 영토를 늘렸다",
+      "교황이 기사들의 참전을 금지했다"
+     ]
+    },
+    {
+     "id": "M22",
+     "from": [
+      "md-nobles"
+     ],
+     "to": "md-king",
+     "kind": "normal",
+     "reason": "왕을 견제하던 제후 세력이 약해지자 왕이 나라 전체를 직접 다스리게 되었다",
+     "distractors": [
+      "제후가 약해지자 교황이 나라를 다스렸다",
+      "왕도 함께 힘을 잃어 도시가 나라를 다스렸다"
+     ]
+    },
+    {
+     "id": "M23",
+     "from": [
+      "md-manor-collapse",
+      "md-church-decline",
+      "md-king"
+     ],
+     "to": "md-end",
+     "kind": "major",
+     "reason": "중세를 떠받치던 장원제·봉건제·교황권이 함께 약해져 중세 사회가 무너졌다",
+     "distractors": [
+      "교황이 중세를 끝내기로 선언했다",
+      "이민족이 다시 침입해 중세가 끝났다"
+     ]
+    }
+   ],
+   "teacherNotes": [
+    {
+     "row": 6,
+     "text": "교사용 메모: 실제로는 1차 십자군 1096이 보름스 협약 1122보다 앞섬"
+    }
+   ]
+  },
+  {
+   "id": "modern",
+   "title": "근대",
+   "period": "modern",
+   "rows": [
+    [
+     {
+      "group": {
+       "id": "g-it-ren",
+       "owner": "mo-it-ren",
+       "slots": [
+        {
+         "label": "배경",
+         "node": "mo-it-ren-bg"
+        },
+        {
+         "label": "특징",
+         "node": "mo-it-ren-feat"
+        }
+       ]
+      }
+     },
+     {
+      "group": {
+       "id": "g-north-ren",
+       "owner": "mo-north-ren",
+       "slots": [
+        {
+         "label": "배경",
+         "node": "mo-north-ren-bg"
+        },
+        {
+         "label": "특징",
+         "node": "mo-north-ren-feat"
+        }
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "group": {
+       "id": "g-reformation",
+       "owner": "mo-reformation",
+       "slots": [
+        {
+         "label": "배경",
+         "node": "mo-ref-bg"
+        },
+        {
+         "label": "전개",
+         "node": "mo-ref-dev"
+        },
+        {
+         "label": "확산",
+         "node": "mo-ref-spread"
+        },
+        {
+         "label": "결과",
+         "node": "mo-ref-res"
+        }
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "group": {
+       "id": "g-voyages",
+       "owner": "mo-voyages",
+       "slots": [
+        {
+         "label": "배경",
+         "node": "mo-voy-bg"
+        },
+        {
+         "label": "과정",
+         "node": "mo-voy-proc"
+        }
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "group": {
+       "id": "g-impact",
+       "owner": null,
+       "slots": [
+        {
+         "label": "영향: 유럽",
+         "node": "mo-europe"
+        },
+        {
+         "label": "영향: 아메리카",
+         "node": "mo-america"
+        }
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "label": "재정·군사 국가의 등장"
+     }
+    ],
+    [
+     {
+      "node": "mo-war-change"
+     },
+     {
+      "node": "mo-army"
+     },
+     {
+      "node": "mo-bureau"
+     }
+    ],
+    [
+     {
+      "group": {
+       "id": "g-policy",
+       "owner": null,
+       "slots": [
+        {
+         "label": "상공업자 지원",
+         "node": "mo-merchant"
+        },
+        {
+         "label": "중상주의",
+         "node": "mo-mercantilism"
+        }
+       ]
+      }
+     },
+     {
+      "node": "mo-fiscal"
+     }
+    ]
+   ],
+   "nodes": {
+    "mo-it-ren": {
+     "card": "이탈리아 르네상스",
+     "detail": null
+    },
+    "mo-it-ren-bg": {
+     "card": "동방 무역으로 부유해진 도시(피렌체 등), 고대 로마 문화 유산, 비잔티움 학자의 이주",
+     "detail": null
+    },
+    "mo-it-ren-feat": {
+     "card": "인간 중심(인문주의), 고전 문화 부활: 레오나르도 다빈치, 미켈란젤로",
+     "detail": null
+    },
+    "mo-north-ren": {
+     "card": "알프스 이북 르네상스",
+     "detail": null
+    },
+    "mo-north-ren-bg": {
+     "card": "이탈리아 르네상스의 영향",
+     "detail": null
+    },
+    "mo-north-ren-feat": {
+     "card": "사회·교회 비판, 성서 연구: 에라스뮈스『우신예찬』, 토머스 모어『유토피아』",
+     "detail": null
+    },
+    "mo-reformation": {
+     "card": "종교 개혁",
+     "detail": null
+    },
+    "mo-ref-bg": {
+     "card": "교회의 부패, 면벌부 판매",
+     "detail": null
+    },
+    "mo-ref-dev": {
+     "card": "1517년 루터의 95개조 반박문",
+     "detail": null
+    },
+    "mo-ref-spread": {
+     "card": "칼뱅(직업 소명설, 상공 시민층의 지지), 영국 국교회(헨리 8세)",
+     "detail": null
+    },
+    "mo-ref-res": {
+     "card": "아우크스부르크 화의(1555)로 루터파 인정, 종교 전쟁",
+     "detail": null
+    },
+    "mo-voyages": {
+     "card": "신항로 개척",
+     "detail": null
+    },
+    "mo-voy-bg": {
+     "card": "향신료 수요, 이슬람 상인의 지중해 무역 장악, 『동방견문록』, 나침반·항해술 발달",
+     "detail": null
+    },
+    "mo-voy-proc": {
+     "card": "바스쿠 다 가마(인도 항로), 콜럼버스(아메리카), 마젤란 일행(세계 일주)",
+     "detail": null
+    },
+    "mo-europe": {
+     "card": "무역 중심이 대서양으로 이동(상업 혁명), 물가 급등(가격 혁명)",
+     "detail": null
+    },
+    "mo-america": {
+     "card": "아스테카·잉카 멸망, 원주민 감소, 아프리카인 노예 무역",
+     "detail": null
+    },
+    "mo-war-change": {
+     "card": "전쟁 형태 변화",
+     "detail": "화약 무기, 대규모 보병 중심의 전투"
+    },
+    "mo-army": {
+     "card": "상비군 구축",
+     "detail": "평소에도 유지하는 직업 군대"
+    },
+    "mo-bureau": {
+     "card": "관료제 성립",
+     "detail": "왕의 명령을 집행하는 전문 관리 조직"
+    },
+    "mo-merchant": {
+     "card": "특권을 주고 보호해 세금 수입을 늘림",
+     "detail": null
+    },
+    "mo-mercantilism": {
+     "card": "수출을 늘리고 수입을 억제해 금·은 축적, 식민지 확보",
+     "detail": null
+    },
+    "mo-fiscal": {
+     "card": "재정·군사 국가",
+     "detail": "세금과 상공업 수입으로 상비군·관료제를 유지하는 국가"
+    }
+   },
+   "arrows": [
+    {
+     "id": "f-mo-1",
+     "from": [
+      "mo-army",
+      "mo-bureau"
+     ],
+     "to": "mo-mercantilism",
+     "kind": "flow",
+     "reason": null,
+     "distractors": []
+    },
+    {
+     "id": "N1",
+     "from": [
+      "mo-it-ren"
+     ],
+     "to": "mo-north-ren",
+     "kind": "normal",
+     "reason": "이탈리아에서 시작된 르네상스가 알프스 북쪽으로 퍼졌고, 그곳에서는 사회와 교회를 비판하는 성격이 강해졌다",
+     "distractors": [
+      "알프스 이북에서 먼저 시작해 이탈리아로 퍼졌다",
+      "이탈리아 르네상스가 실패하자 그 대신 일어났다"
+     ]
+    },
+    {
+     "id": "N2",
+     "from": [
+      "mo-north-ren"
+     ],
+     "to": "mo-reformation",
+     "kind": "normal",
+     "reason": "성서를 연구하고 교회의 타락을 비판한 인문주의자들의 활동이 종교 개혁의 바탕이 되었다",
+     "distractors": [
+      "르네상스가 교황권을 강화해 종교 개혁을 불러왔다",
+      "종교 개혁이 끝난 뒤에야 르네상스가 시작되었다"
+     ]
+    },
+    {
+     "id": "N3",
+     "from": [
+      "mo-voyages"
+     ],
+     "to": "mo-europe",
+     "kind": "normal",
+     "reason": "무역의 중심이 지중해에서 대서양으로 옮겨 가고, 아메리카의 은이 대량으로 들어와 물가가 크게 올랐다",
+     "distractors": [
+      "지중해 무역이 더욱 활발해졌다",
+      "은이 줄어 물가가 크게 떨어졌다"
+     ]
+    },
+    {
+     "id": "N4",
+     "from": [
+      "mo-voyages"
+     ],
+     "to": "mo-america",
+     "kind": "normal",
+     "reason": "아스테카·잉카 문명이 무너지고 원주민이 크게 줄자, 부족한 노동력을 채우려고 아프리카인을 노예로 끌고 왔다",
+     "distractors": [
+      "원주민이 유럽으로 이주해 인구가 늘었다",
+      "유럽인이 원주민 문명을 보호해 그대로 남았다"
+     ]
+    },
+    {
+     "id": "N5",
+     "from": [
+      "mo-war-change"
+     ],
+     "to": "mo-army",
+     "kind": "normal",
+     "reason": "화약 무기와 대규모 보병 전투가 중심이 되자, 늘 훈련된 군대를 유지할 필요가 생겼다",
+     "distractors": [
+      "기사의 기마 전투가 다시 중요해졌다",
+      "전쟁이 사라져 군대가 필요 없어졌다"
+     ]
+    },
+    {
+     "id": "N6",
+     "from": [
+      "mo-army"
+     ],
+     "to": "mo-bureau",
+     "kind": "normal",
+     "reason": "군대를 유지하고 세금을 거두려면 왕의 명령을 전국에서 집행할 관리 조직이 필요했다",
+     "distractors": [
+      "상비군이 관리 대신 나라를 다스렸다",
+      "제후들이 왕 대신 세금을 거두었다"
+     ]
+    },
+    {
+     "id": "N7",
+     "from": [
+      "mo-army",
+      "mo-bureau"
+     ],
+     "to": "mo-merchant",
+     "kind": "major",
+     "reason": "군대와 관리를 유지하는 데 막대한 돈이 들어, 왕은 상공업을 키우고 수출을 늘려 나라의 부를 쌓으려 했다",
+     "distractors": [
+      "돈이 남아 상공업자에게 나눠 주었다",
+      "농업만 장려하고 무역은 금지했다"
+     ]
+    },
+    {
+     "id": "N8",
+     "from": [
+      "mo-bureau"
+     ],
+     "to": "mo-fiscal",
+     "kind": "major",
+     "reason": "세금을 거두는 관료제와 그 돈으로 유지되는 상비군이 맞물려, 전쟁을 치르려고 재정을 키우는 국가가 나타났다",
+     "distractors": [
+      "군대를 줄이고 세금을 없앤 국가가 나타났다",
+      "교황이 군대와 재정을 맡는 국가가 나타났다"
+     ]
+    }
+   ],
+   "teacherNotes": []
+  }
+ ],
+ "crossLinks": [
+  {
+   "id": "X1",
+   "a": {
+    "board": "rome",
+    "node": "ro-west-fall"
+   },
+   "b": {
+    "board": "medieval",
+    "node": "md-migration"
+   },
+   "reason": "로마 영토로 들어온 게르만족이 서로마를 무너뜨렸고, 그 자리에 세운 게르만 왕국들에서 중세가 시작되었다",
+   "distractors": [
+    "동로마가 서로마를 정복하면서 중세가 시작되었다",
+    "게르만족이 로마를 지키다 사라져 중세가 시작되었다"
+   ]
+  },
+  {
+   "id": "X2",
+   "a": {
+    "board": "rome",
+    "node": "ro-icon-ban"
+   },
+   "b": {
+    "board": "medieval",
+    "node": "md-pope"
+   },
+   "reason": "금지령으로 동로마 황제와 대립하게 된 교황이 새 보호자를 찾아 프랑크 왕국과 손잡고 카롤루스에게 관을 씌웠다",
+   "distractors": [
+    "교황이 동로마 황제의 명령에 따라 카롤루스에게 관을 씌웠다",
+    "카롤루스가 성상 숭배를 금지해 교황의 환심을 샀다"
+   ]
+  },
+  {
+   "id": "X3",
+   "a": {
+    "board": "medieval",
+    "node": "md-king"
+   },
+   "b": {
+    "board": "modern",
+    "node": "mo-fiscal"
+   },
+   "reason": "제후가 몰락하고 강해진 왕권을 바탕으로, 왕이 상비군과 관료제를 직접 갖추는 국가로 나아갈 수 있었다",
+   "distractors": [
+    "교황이 왕에게 군대와 관리를 맡겨 주었다",
+    "제후들이 힘을 합쳐 왕 대신 나라를 운영했다"
+   ]
+  },
+  {
+   "id": "X4",
+   "a": {
+    "board": "medieval",
+    "node": "md-trade"
+   },
+   "b": {
+    "board": "modern",
+    "node": "mo-it-ren-bg"
+   },
+   "reason": "동방 무역으로 부유해진 이탈리아 도시의 상인들이 학문과 예술을 후원해 르네상스가 시작되었다",
+   "distractors": [
+    "무역이 끊기자 이탈리아 사람들이 예술에 매달렸다",
+    "교황이 무역 이익으로 르네상스를 명령했다"
+   ]
+  }
+ ]
+}
