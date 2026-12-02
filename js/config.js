@@ -2,14 +2,11 @@
 
 // Firebase 콘솔 → 프로젝트 설정 → 내 앱 → SDK 설정 및 구성 에서 복사한 값
 export const firebaseConfig = {
-  apiKey: "AIzaSyAIshADrxCoTon_FSUV1BBYH6BcfC2z_qo",
-  authDomain: "casual-review.firebaseapp.com",
-  databaseURL: "https://casual-review-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "casual-review",
-  storageBucket: "casual-review.firebasestorage.app",
-  messagingSenderId: "604078354606",
-  appId: "1:604078354606:web:050cd70b8729a26511fd3f",
-  measurementId: "G-9T76RTSEMQ"
+  apiKey: 'AIzaSyAIshADrxCoTon_FSUV1BBYH6BcfC2z_qo',
+  authDomain: 'casual-review.firebaseapp.com',
+  databaseURL: 'https://casual-review-default-rtdb.asia-southeast1.firebasedatabase.app',
+  projectId: 'casual-review',
+  appId: '1:604078354606:web:050cd70b8729a26511fd3f',
 
 };
 
