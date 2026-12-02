@@ -13,4 +13,4 @@ export const firebaseConfig = const firebaseConfig = {
 };
 
 // 관리 비밀번호의 SHA-256 값 (tools/pin-hash.html 에서 만들기). 아래 값은 비밀번호 0000 입니다.
-export const adminPinHash = '658fd842b7264dd9a15c3c471f2ee1ae07bf0739353c751cf441cc8e668c7915';
+export const adminPinHash = 'f8b40ff421c5607a72a3850306b3e25c70b36e0544c09bcb49e85db8a8fe6924';
